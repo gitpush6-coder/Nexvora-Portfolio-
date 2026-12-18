@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08090D" />
+  <title>Nexvora Tech India</title>
+  <meta
+    name="description"
+    content="NEXVORA TECH INDIA — Custom software engineering, modern web platforms, mobile applications, WhatsApp Business API workflows, payment integrations, and AI automation."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nexvora Tech India — Custom Software & Digital Engineering" />
+  <meta
+    property="og:description"
+    content="NEXVORA TECH INDIA engineers scalable custom software, high-performing web applications, mobile apps, payment integrations, and autonomous business workflows."
+  />
+  <meta property="og:image" content="/Nexvora.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nexvora Tech India" />
+  <meta
+    name="twitter:description"
+    content="Custom software, web platforms, mobile applications, and intelligent automation by NEXVORA TECH INDIA."
+  />
+  <meta name="twitter:image" content="/Nexvora.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('nexvora_theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        if (!saved) localStorage.setItem('nexvora_theme', theme);
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
